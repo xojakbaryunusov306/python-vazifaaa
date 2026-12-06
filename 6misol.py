@@ -1,0 +1,6 @@
+soz=input("Sozni kiriting: ")
+print("Kotta harflarda: ", soz.upper())
+print("Kichik harflarda: ", soz.lower())
+print("Soz uzunligi: ", len(soz))
+print("Birinchi harf: ", soz[0])
+print("Oxirgi harf: ", soz[-1])
